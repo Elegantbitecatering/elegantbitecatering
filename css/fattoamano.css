@@ -282,6 +282,22 @@ body
     font-size: 50px;
 }
 
+.reviews_Container
+{
+    text-align: center;
+    padding-top: 5%;
+    padding-bottom: 0%;
+    text-decoration: none;
+}
+
+.reviews_text
+{
+    font-family: "cofo-gothic-variable", sans-serif;
+    font-variation-settings: "wght" 800;
+    color: black;
+    font-size: 50px;
+}
+
 .street_food_finder_button
 {
     background-color: transparent;
@@ -485,7 +501,7 @@ footer
 
 .embedsocial-widget
 {
-    margin-top: 10%;
+    margin-top: 5%;
 }
 
 .copyright
